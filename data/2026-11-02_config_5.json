@@ -1,0 +1,313 @@
+{
+  "searchDate": "2026-11-02",
+  "results": [
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-06 00:00:00",
+      "returnDate": "2026-12-10 00:00:00",
+      "tripDays": 4,
+      "price": 209.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTA2agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTItMTBqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-19 00:00:00",
+      "returnDate": "2026-11-22 00:00:00",
+      "tripDays": 3,
+      "price": 223.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTE5agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMjJqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-22 00:00:00",
+      "returnDate": "2026-11-26 00:00:00",
+      "tripDays": 4,
+      "price": 223.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTIyagcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMjZqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-19 00:00:00",
+      "returnDate": "2026-11-26 00:00:00",
+      "tripDays": 7,
+      "price": 223.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTE5agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMjZqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-06 00:00:00",
+      "returnDate": "2026-12-13 00:00:00",
+      "tripDays": 7,
+      "price": 226.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTA2agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTItMTNqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-17 00:00:00",
+      "returnDate": "2026-12-24 00:00:00",
+      "tripDays": 7,
+      "price": 231.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE3agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTItMjRqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-10 00:00:00",
+      "returnDate": "2026-12-13 00:00:00",
+      "tripDays": 3,
+      "price": 240.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTItMTNqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-12 00:00:00",
+      "returnDate": "2026-11-15 00:00:00",
+      "tripDays": 3,
+      "price": 246.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTEyagcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMTVqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-31 00:00:00",
+      "returnDate": "2027-01-03 00:00:00",
+      "tripDays": 3,
+      "price": 247.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjctMDEtMDNqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-20 00:00:00",
+      "returnDate": "2026-12-24 00:00:00",
+      "tripDays": 4,
+      "price": 248.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIwagcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTItMjRqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2027-04-22 00:00:00",
+      "returnDate": "2027-04-25 00:00:00",
+      "tripDays": 3,
+      "price": 251.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA0LTIyagcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjctMDQtMjVqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-15 00:00:00",
+      "returnDate": "2026-11-22 00:00:00",
+      "tripDays": 7,
+      "price": 260.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTE1agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMjJqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-24 00:00:00",
+      "returnDate": "2026-12-31 00:00:00",
+      "tripDays": 7,
+      "price": 266.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTItMzFqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-05 00:00:00",
+      "returnDate": "2026-11-12 00:00:00",
+      "tripDays": 7,
+      "price": 270.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTA1agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMTJqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2027-03-25 00:00:00",
+      "returnDate": "2027-04-01 00:00:00",
+      "tripDays": 7,
+      "price": 272.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTI1agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjctMDQtMDFqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2027-04-15 00:00:00",
+      "returnDate": "2027-04-22 00:00:00",
+      "tripDays": 7,
+      "price": 272.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA0LTE1agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjctMDQtMjJqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-15 00:00:00",
+      "returnDate": "2026-11-19 00:00:00",
+      "tripDays": 4,
+      "price": 276.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTE1agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMTlqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-12 00:00:00",
+      "returnDate": "2026-11-19 00:00:00",
+      "tripDays": 7,
+      "price": 276.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTEyagcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMTlqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-05 00:00:00",
+      "returnDate": "2026-11-08 00:00:00",
+      "tripDays": 3,
+      "price": 281.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTA1agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMDhqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2027-03-07 00:00:00",
+      "returnDate": "2027-03-11 00:00:00",
+      "tripDays": 4,
+      "price": 293.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTA3agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjctMDMtMTFqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2027-03-18 00:00:00",
+      "returnDate": "2027-03-21 00:00:00",
+      "tripDays": 3,
+      "price": 318.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTE4agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjctMDMtMjFqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2027-04-25 00:00:00",
+      "returnDate": "2027-04-29 00:00:00",
+      "tripDays": 4,
+      "price": 318.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA0LTI1agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjctMDQtMjlqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-13 00:00:00",
+      "returnDate": "2026-12-17 00:00:00",
+      "tripDays": 4,
+      "price": 334.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTItMTdqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-08 00:00:00",
+      "returnDate": "2026-11-12 00:00:00",
+      "tripDays": 4,
+      "price": 337.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTA4agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMTJqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-11-08 00:00:00",
+      "returnDate": "2026-11-15 00:00:00",
+      "tripDays": 7,
+      "price": 337.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTA4agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTEtMTVqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-17 00:00:00",
+      "returnDate": "2026-12-20 00:00:00",
+      "tripDays": 3,
+      "price": 345.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE3agcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTItMjBqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-13 00:00:00",
+      "returnDate": "2026-12-20 00:00:00",
+      "tripDays": 7,
+      "price": 345.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTEzagcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTItMjBqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "ATH",
+      "destination": "RTM",
+      "originReturn": "ATH",
+      "outboundDate": "2026-12-10 00:00:00",
+      "returnDate": "2026-12-17 00:00:00",
+      "tripDays": 7,
+      "price": 348.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTEwagcIARIDQVRIcgcIARIDUlRNGh4SCjIwMjYtMTItMTdqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    }
+  ]
+}
