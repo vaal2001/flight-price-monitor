@@ -1,6 +1,6 @@
 [flight_search]
-origins = ["ATH"]
-destinations = ["RTM"]
-returns = ["ATH"]
+origins = ["EIN"]
+destinations = ["CTA", "PMO", "PDL"]
+returns = ["AMS", "RTM", "EIN", "BRU"]
 minDays = 2
 maxDays = 7
