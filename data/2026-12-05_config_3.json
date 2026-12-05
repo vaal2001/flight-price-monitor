@@ -1,0 +1,181 @@
+{
+  "searchDate": "2026-12-05",
+  "results": [
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "RTM",
+      "outboundDate": "2027-09-04 00:00:00",
+      "returnDate": "2027-09-08 00:00:00",
+      "tripDays": 4,
+      "price": 157.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDktMDhqBwgBEgNQTU9yBwgBEgNSVE1AAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "EIN",
+      "outboundDate": "2027-09-04 00:00:00",
+      "returnDate": "2027-09-08 00:00:00",
+      "tripDays": 4,
+      "price": 157.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDktMDhqBwgBEgNQTU9yBwgBEgNFSU5AAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "BRU",
+      "outboundDate": "2027-09-04 00:00:00",
+      "returnDate": "2027-09-08 00:00:00",
+      "tripDays": 4,
+      "price": 157.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA5LTA0agcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDktMDhqBwgBEgNQTU9yBwgBEgNCUlVAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "CTA",
+      "originReturn": "RTM",
+      "outboundDate": "2027-07-18 00:00:00",
+      "returnDate": "2027-07-22 00:00:00",
+      "tripDays": 4,
+      "price": 201.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA3LTE4agcIARIDUlRNcgcIARIDQ1RBGh4SCjIwMjctMDctMjJqBwgBEgNDVEFyBwgBEgNSVE1AAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "CTA",
+      "originReturn": "BRU",
+      "outboundDate": "2027-07-18 00:00:00",
+      "returnDate": "2027-07-22 00:00:00",
+      "tripDays": 4,
+      "price": 201.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA3LTE4agcIARIDUlRNcgcIARIDQ1RBGh4SCjIwMjctMDctMjJqBwgBEgNDVEFyBwgBEgNCUlVAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "BRU",
+      "outboundDate": "2027-07-20 00:00:00",
+      "returnDate": "2027-07-23 00:00:00",
+      "tripDays": 3,
+      "price": 202.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA3LTIwagcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDctMjNqBwgBEgNQTU9yBwgBEgNCUlVAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "BRU",
+      "outboundDate": "2027-07-20 00:00:00",
+      "returnDate": "2027-07-27 00:00:00",
+      "tripDays": 7,
+      "price": 202.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA3LTIwagcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDctMjdqBwgBEgNQTU9yBwgBEgNCUlVAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "AMS",
+      "outboundDate": "2027-08-20 00:00:00",
+      "returnDate": "2027-08-25 00:00:00",
+      "tripDays": 5,
+      "price": 218.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA4LTIwagcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDgtMjVqBwgBEgNQTU9yBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "EIN",
+      "outboundDate": "2027-08-20 00:00:00",
+      "returnDate": "2027-08-25 00:00:00",
+      "tripDays": 5,
+      "price": 218.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA4LTIwagcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDgtMjVqBwgBEgNQTU9yBwgBEgNFSU5AAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "BRU",
+      "outboundDate": "2027-08-20 00:00:00",
+      "returnDate": "2027-08-25 00:00:00",
+      "tripDays": 5,
+      "price": 218.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA4LTIwagcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDgtMjVqBwgBEgNQTU9yBwgBEgNCUlVAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "CTA",
+      "originReturn": "EIN",
+      "outboundDate": "2027-07-18 00:00:00",
+      "returnDate": "2027-07-25 00:00:00",
+      "tripDays": 7,
+      "price": 229.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA3LTE4agcIARIDUlRNcgcIARIDQ1RBGh4SCjIwMjctMDctMjVqBwgBEgNDVEFyBwgBEgNFSU5AAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "CTA",
+      "originReturn": "RTM",
+      "outboundDate": "2027-08-05 00:00:00",
+      "returnDate": "2027-08-12 00:00:00",
+      "tripDays": 7,
+      "price": 235.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA4LTA1agcIARIDUlRNcgcIARIDQ1RBGh4SCjIwMjctMDgtMTJqBwgBEgNDVEFyBwgBEgNSVE1AAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "CTA",
+      "originReturn": "BRU",
+      "outboundDate": "2027-08-12 00:00:00",
+      "returnDate": "2027-08-15 00:00:00",
+      "tripDays": 3,
+      "price": 256.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA4LTEyagcIARIDUlRNcgcIARIDQ1RBGh4SCjIwMjctMDgtMTVqBwgBEgNDVEFyBwgBEgNCUlVAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "AMS",
+      "outboundDate": "2027-08-10 00:00:00",
+      "returnDate": "2027-08-13 00:00:00",
+      "tripDays": 3,
+      "price": 284.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA4LTEwagcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDgtMTNqBwgBEgNQTU9yBwgBEgNBTVNAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "RTM",
+      "outboundDate": "2027-08-10 00:00:00",
+      "returnDate": "2027-08-13 00:00:00",
+      "tripDays": 3,
+      "price": 284.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA4LTEwagcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDgtMTNqBwgBEgNQTU9yBwgBEgNSVE1AAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    },
+    {
+      "origin": "RTM",
+      "destination": "PMO",
+      "originReturn": "EIN",
+      "outboundDate": "2027-08-06 00:00:00",
+      "returnDate": "2027-08-13 00:00:00",
+      "tripDays": 7,
+      "price": 329.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA4LTA2agcIARIDUlRNcgcIARIDUE1PGh4SCjIwMjctMDgtMTNqBwgBEgNQTU9yBwgBEgNFSU5AAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    }
+  ]
+}
