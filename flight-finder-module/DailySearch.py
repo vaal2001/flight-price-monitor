@@ -91,8 +91,10 @@ if __name__ == "__main__":
     searchParams = {
         **loadConfig(args.config),
         "configName": args.config,
-        "dateFrom": date(2027, 7, 16).isoformat(),
-        "dateTo": (date(2027, 7, 16) + timedelta(days=50)).isoformat(),
+        #"dateFrom": date(2027, 7, 16).isoformat(),
+        #"dateTo": (date(2027, 7, 16) + timedelta(days=50)).isoformat(),
+        "dateFrom": date.today().isoformat(),
+        "dateTo": (date.today() + timedelta(days=179)).isoformat(),
         "adults": 1,
         "roundtrip": True,
         "directOnly": True,
