@@ -16,9 +16,10 @@ def loadConfig(configName):
     settings = config["flight_search"]
 
     return {
-        "origins": json.loads(settings["origins"]),
-        "destinations": json.loads(settings["destinations"]),
-        "returns": json.loads(settings["returns"]),
+        "out_origins": json.loads(settings["out_origins"]),
+        "out_destinations": json.loads(settings["out_destinations"]),
+        "in_origins": json.loads(settings["in_origins"]),
+        "in_destinations": json.loads(settings["in_destinations"]),
         "minDays": settings.getint("minDays"),
         "maxDays": settings.getint("maxDays"),
     }
@@ -51,9 +52,10 @@ def DailySearch(searchParams):
     print()
 
     flights = SearchFlightsRange(
-        origins=searchParams['origins'],
-        destinations=searchParams['destinations'],
-        returns=searchParams['returns'],
+        out_origins=searchParams['out_origins'],
+        out_destinations=searchParams['out_destinations'],
+        in_origins=searchParams['in_origins'],
+        in_destinations=searchParams['in_destinations'],
         dateFrom=searchParams['dateFrom'],
         dateTo=searchParams['dateTo'],
         minDays=searchParams['minDays'],
@@ -91,10 +93,11 @@ if __name__ == "__main__":
     searchParams = {
         **loadConfig(args.config),
         "configName": args.config,
-        #"dateFrom": date(2027, 7, 16).isoformat(),
-        #"dateTo": (date(2027, 7, 16) + timedelta(days=50)).isoformat(),
-        "dateFrom": date.today().isoformat(),
-        "dateTo": (date.today() + timedelta(days=179)).isoformat(),
+        "dateFrom": date(2027, 3, 1).isoformat(),
+        "dateTo": date(2027, 4, 10).isoformat(),
+        # "dateTo": (date(2027, 7, 16) + timedelta(days=50)).isoformat(),
+        # "dateFrom": date.today().isoformat(),
+        # "dateTo": (date.today() + timedelta(days=179)).isoformat(),
         "adults": 1,
         "roundtrip": True,
         "directOnly": True,

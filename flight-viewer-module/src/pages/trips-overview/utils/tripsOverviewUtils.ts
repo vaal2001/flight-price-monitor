@@ -49,16 +49,17 @@ export async function loadTrips(snapshotName: string): Promise<Trip[]> {
 
         for (const item of results) {
           trips.push({
-            origin: item.origin,
-            destination: item.destination,
-            return: item.originReturn,
+            outOrigin: item.outOrigin,
+            outDestination: item.outDestination,
+            inOrigin: item.inOrigin,
+            inDestination: item.inDestination,
             outbound: new Date(item.outboundDate),
             inbound: new Date(item.returnDate),
             days: item.tripDays,
             price: item.price,
             currency: item.currency,
             url: item.url,
-          });
+        });
         }
       } catch (err) {
         console.error(`Failed to load ${filePath}:`, err);

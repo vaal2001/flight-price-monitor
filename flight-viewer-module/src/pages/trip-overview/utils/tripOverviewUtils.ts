@@ -44,9 +44,10 @@ export async function loadAllTripsSortedBySearchDate(): Promise<SearchedTrip[]> 
                 return items.map((item: any) => ({
                     searchDate: new Date(searchDateString),
                     trip: {
-                        origin: item.origin,
-                        destination: item.destination,
-                        return: item.originReturn,
+                        outOrigin: item.outOrigin,
+                        outDestination: item.outDestination,
+                        inOrigin: item.inOrigin,
+                        inDestination: item.inDestination,
                         outbound: new Date(item.outboundDate),
                         inbound: new Date(item.returnDate),
                         days: item.tripDays,
@@ -71,25 +72,33 @@ export async function loadAllTripsSortedBySearchDate(): Promise<SearchedTrip[]> 
 
 export function addStarred(trip: StarredTrip) {
     const trips = getAllStarred();
+
     const alreadyStarred = trips.some(
-        (t) => 
-            t.origin === trip.origin &&
-            t.return === trip.return &&
+        (t) =>
+            t.outOrigin === trip.outOrigin &&
+            t.outDestination === trip.outDestination &&
+            t.inOrigin === trip.inOrigin &&
+            t.inDestination === trip.inDestination &&
             t.outbound.getTime() === trip.outbound.getTime() &&
             t.days === trip.days
     );
 
     if (alreadyStarred) return;
 
-    localStorage.setItem("starredTrips", JSON.stringify([ ...trips, trip ]));
+    localStorage.setItem(
+        "starredTrips",
+        JSON.stringify([...trips, trip])
+    );
 }
 
 export function removeStarred(trip: StarredTrip) {
     const trips = getAllStarred().filter(
-        (t) => 
+        (t) =>
             !(
-                t.origin === trip.origin &&
-                t.return === trip.return &&
+                t.outOrigin === trip.outOrigin &&
+                t.outDestination === trip.outDestination &&
+                t.inOrigin === trip.inOrigin &&
+                t.inDestination === trip.inDestination &&
                 t.outbound.getTime() === trip.outbound.getTime() &&
                 t.days === trip.days
             )

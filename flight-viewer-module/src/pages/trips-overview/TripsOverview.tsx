@@ -17,8 +17,8 @@ export default function TripsOverview() {
     const [selectedTrips, setSelectedTrips] = useState<Trip[]>([]);
     const [isLoading, setIsLoading] = useState(false);
 
-    const searchOrigin = getParam("origin");
-    const searchReturn = getParam("return");
+    const searchOrigin = getParam("outOrigin");
+    const searchReturn = getParam("inDestination");
     const maxPrice = getParam("maxPrice");
     const startDate = getParam("startDate");
     const endDate = getParam("endDate");
@@ -151,11 +151,14 @@ export default function TripsOverview() {
         const rangeEnd = getDate(endDate);
         
         const filteredTrips = allTrips.filter((trip) => {
-            const matchesSearch = 
-                (!queryOrigin && queryReturn) ||
-                (!queryOrigin && trip.return.includes(queryReturn)) ||
-                (trip.origin.includes(queryOrigin) && !queryReturn) ||
-                (trip.origin.includes(queryOrigin) && trip.return.includes(queryReturn));
+            const matchesSearch =
+                (!queryOrigin && !queryReturn) ||
+                (!queryOrigin && trip.inDestination.includes(queryReturn)) ||
+                (trip.outOrigin.includes(queryOrigin) && !queryReturn) ||
+                (
+                    trip.outOrigin.includes(queryOrigin) &&
+                    trip.inDestination.includes(queryReturn)
+                );
 
             const matchesPrices = 
                 maxPrice === '' ||
@@ -241,7 +244,7 @@ export default function TripsOverview() {
                         {starred.map((trip, index) => (
                             <article
                                 className="starred-card"
-                                key={`${trip.origin}-${trip.return}-${trip.outbound.getTime()}-${index}`}
+                                key={`${trip.outOrigin}-${trip.inDestination}-${trip.outbound.getTime()}-${index}`}
                             >
                                 <div className="starred-card-top">
                                     <span className="starred-badge">
@@ -253,8 +256,10 @@ export default function TripsOverview() {
 
                                 <div className="starred-route">
                                     <div className="starred-airport">
-                                        <span className="starred-airport-label">FROM</span>
-                                        <strong>{trip.origin}</strong>
+                                        <span className="starred-airport-label">OUTBOUND</span>
+                                        <strong>{trip.outOrigin}</strong>
+                                        <span>→</span>
+                                        <strong>{trip.outDestination}</strong>
                                     </div>
 
                                     <div className="starred-route-line" aria-hidden="true">
@@ -265,7 +270,9 @@ export default function TripsOverview() {
 
                                     <div className="starred-airport starred-airport-end">
                                         <span className="starred-airport-label">RETURN</span>
-                                        <strong>{trip.return}</strong>
+                                        <strong>{trip.inOrigin}</strong>
+                                        <span>→</span>
+                                        <strong>{trip.inDestination}</strong>
                                     </div>
                                 </div>
 
@@ -288,8 +295,8 @@ export default function TripsOverview() {
                                     type="button"
                                     onClick={() => {
                                         const params = new URLSearchParams({
-                                            origin: trip.origin,
-                                            return: trip.return,
+                                            outOrigin: trip.outOrigin,
+                                            inDestination: trip.inDestination,
                                             outbound: `${trip.outbound.getFullYear()}-${String(trip.outbound.getMonth() + 1).padStart(2, "0")}-${String(trip.outbound.getDate()).padStart(2, "0")} 00:00:00`,
                                             days: String(trip.days)
                                         });
@@ -308,22 +315,22 @@ export default function TripsOverview() {
 
             <section className="filters">
                 <label className="filter-field search-field">
-                    <span>Search Origin</span>
-                    <input 
+                    <span>Search Outbound Origin</span>
+                    <input
                         type="search"
-                        placeholder="Origin airport"
+                        placeholder="Outbound origin airport"
                         value={searchOrigin}
-                        onChange={(event) => setFilter("origin", event.target.value)}
+                        onChange={(event) => setFilter("outOrigin", event.target.value)}
                     />
                 </label>
 
                 <label className="filter-field search-field">
-                    <span>Search Return</span>
-                    <input 
+                    <span>Search Return Destination</span>
+                    <input
                         type="search"
-                        placeholder="Return airport"
+                        placeholder="Return destination airport"
                         value={searchReturn}
-                        onChange={(event) => setFilter("return", event.target.value)}
+                        onChange={(event) => setFilter("inDestination", event.target.value)}
                     />
                 </label>
 
@@ -482,12 +489,12 @@ export default function TripsOverview() {
                                                     top: `${item.lane * 22 + 3}px`,
                                                     backgroundColor: barColor,
                                                 }}
-                                                title={`${trip.origin} → ${trip.destination} → ${trip.return} | ${price} (${trip.days})`}
-                                                aria-label={`${trip.origin} to ${trip.destination}, ${price}`}
+                                                title={`Outbound: ${trip.outOrigin} → ${trip.outDestination} | Return: ${trip.inOrigin} → ${trip.inDestination} | ${price} (${trip.days} days)`}
+                                                aria-label={`Outbound ${trip.outOrigin} to ${trip.outDestination}, return ${trip.inOrigin} to ${trip.inDestination}, ${price}`}
                                                 onClick={() => {
                                                     const params = new URLSearchParams({
-                                                        origin: trip.origin,
-                                                        return: trip.return,
+                                                        outOrigin: trip.outOrigin,
+                                                        inDestination: trip.inDestination,
                                                         outbound: `${trip.outbound.getFullYear()}-${String(trip.outbound.getMonth() + 1).padStart(2, "0")}-${String(trip.outbound.getDate()).padStart(2, "0")} 00:00:00`,
                                                         days: String(trip.days),
                                                     });

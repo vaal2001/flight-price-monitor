@@ -1,9 +1,10 @@
 import type { assignLanes } from "../pages/trips-overview/utils/tripsOverviewUtils";
 
 export type Trip = {
-    origin: string;
-    destination: string;
-    return: string;
+    outOrigin: string;
+    outDestination: string;
+    inOrigin: string;
+    inDestination: string;
     outbound: Date;
     inbound: Date;
     days: number;
@@ -26,8 +27,10 @@ export type SearchedTrip = {
 };
 
 export type StarredTrip = {
-    origin: string;
-    return: string;
+    outOrigin: string;
+    outDestination: string;
+    inOrigin: string;
+    inDestination: string;
     outbound: Date;
     days: number;
-}
+};

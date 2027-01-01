@@ -13,8 +13,8 @@ export default function TripOverview() {
     const [isLoading, setIsLoading] = useState(true);
     const [isStarred, setIsStarred] = useState(false);
 
-    const origin = searchParams.get("origin") ?? "";
-    const returnAirport = searchParams.get("return") ?? "";
+    const outOrigin = searchParams.get("outOrigin") ?? "";
+    const inDestination = searchParams.get("inDestination") ?? "";
     const outbound = searchParams.get("outbound") ?? "";
     const daysParam = searchParams.get("days");
     const days = daysParam === null ? NaN : Number(daysParam);
@@ -38,8 +38,8 @@ export default function TripOverview() {
                     ].join("-");
 
                     return (
-                        trip.origin === origin &&
-                        trip.return === returnAirport &&
+                        trip.outOrigin === outOrigin &&
+                        trip.inDestination === inDestination &&
                         tripOutbound === requestedOutbound &&
                         trip.days === days
                     );
@@ -66,7 +66,7 @@ export default function TripOverview() {
         return () => {
             cancelled = true;
         };
-    }, [origin, returnAirport, outbound, days]);
+    }, [outOrigin, inDestination, outbound, days]);
 
     const latestTrip = trips[0]?.trip;
 
@@ -77,16 +77,20 @@ export default function TripOverview() {
         }
 
         const starredTrip: StarredTrip = {
-            origin: latestTrip.origin,
-            return: latestTrip.return,
+            outOrigin: latestTrip.outOrigin,
+            outDestination: latestTrip.outDestination,
+            inOrigin: latestTrip.inOrigin,
+            inDestination: latestTrip.inDestination,
             outbound: latestTrip.outbound,
             days: latestTrip.days
         };
 
         const exists = getAllStarred().some(
-            (trip) => 
-                trip.origin === starredTrip.origin &&
-                trip.return === starredTrip.return &&
+            (trip) =>
+                trip.outOrigin === starredTrip.outOrigin &&
+                trip.outDestination === starredTrip.outDestination &&
+                trip.inOrigin === starredTrip.inOrigin &&
+                trip.inDestination === starredTrip.inDestination &&
                 trip.outbound.getTime() === starredTrip.outbound.getTime() &&
                 trip.days === starredTrip.days
         );
@@ -98,11 +102,13 @@ export default function TripOverview() {
         if (!latestTrip) return;
 
         const trip: StarredTrip = {
-            origin: latestTrip.origin,
-            return: latestTrip.return,
+            outOrigin: latestTrip.outOrigin,
+            outDestination: latestTrip.outDestination,
+            inOrigin: latestTrip.inOrigin,
+            inDestination: latestTrip.inDestination,
             outbound: latestTrip.outbound,
             days: latestTrip.days
-        }
+        };
 
         if (isStarred) {
             removeStarred(trip);
@@ -152,15 +158,15 @@ export default function TripOverview() {
                         <TripLeg
                             label="OUTBOUND FLIGHT"
                             date={latestTrip.outbound}
-                            origin={latestTrip.origin}
-                            destination={latestTrip.destination}
+                            origin={latestTrip.outOrigin}
+                            destination={latestTrip.outDestination}
                         />
 
                         <TripLeg
                             label="RETURN FLIGHT"
                             date={latestTrip.inbound}
-                            origin={latestTrip.destination}
-                            destination={latestTrip.return}
+                            origin={latestTrip.inOrigin}
+                            destination={latestTrip.inDestination}
                         />
 
                         <div className="trip-price-panel">
@@ -188,8 +194,8 @@ export default function TripOverview() {
                             <div className="detail-item">
                                 <span className="detail-label">RETURN ROUTE</span>
                                 <strong>
-                                    {latestTrip.destination || 'Unknown origin'} →{' '}
-                                    {latestTrip.origin || 'Unknown destination'}
+                                    {latestTrip.inOrigin || 'Unknown origin'} →{' '}
+                                    {latestTrip.inDestination || 'Unknown destination'}
                                 </strong>
                             </div>
                         </div>

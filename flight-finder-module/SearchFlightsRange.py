@@ -14,10 +14,11 @@ from fli.search import SearchDates
 from urllib.parse import quote
 from gf_search import build_tfs_multi_city
 
-def GoogleFlightsUrl(origin, destination, returnOrigin, outboundDate, returnDate, currency="EUR", adults=1):
-    origin = origin.upper()
-    destination = destination.upper()
-    returnOrigin = returnOrigin.upper()
+def GoogleFlightsUrl(outOrigin, outDestination, inOrigin, inDestination, outboundDate, returnDate, currency="EUR", adults=1):
+    outOrigin = outOrigin.upper()
+    outDestination = outDestination.upper()
+    inOrigin = inOrigin.upper()
+    inDestination = inDestination.upper()
 
     outboundDate = str(outboundDate)[:10]
     returnDate = str(returnDate)[:10]
@@ -25,13 +26,13 @@ def GoogleFlightsUrl(origin, destination, returnOrigin, outboundDate, returnDate
     tfs = build_tfs_multi_city(
         segments=[
             {
-                "from": origin,
-                "to": destination,
+                "from": outOrigin,
+                "to": outDestination,
                 "date": outboundDate,
             },
             {
-                "from": destination,
-                "to": returnOrigin,
+                "from": inOrigin,
+                "to": inDestination,
                 "date": returnDate,
             },
         ],
@@ -41,9 +42,10 @@ def GoogleFlightsUrl(origin, destination, returnOrigin, outboundDate, returnDate
     return f"https://www.google.com/travel/flights/search?tfs={tfs}&hl=en&curr={quote(currency)}"
 
 def SearchFlightsRange(
-    origins: List[str],
-    destinations: List[str],
-    returns: List[str],
+    out_origins: List[str],
+    out_destinations: List[str],
+    in_origins: List[str],
+    in_destinations: List[str],
     dateFrom: str,
     dateTo: str,
     minDays: int,
@@ -61,9 +63,10 @@ def SearchFlightsRange(
         except AttributeError:
             raise ValueError(f"Unknown airport code: {code}")
 
-    originAirports = [getAirport(code) for code in origins]
-    destinationAirports = [getAirport(code) for code in destinations]
-    returnAirports = [getAirport(code) for code in returns]
+    outOriginAirports = [getAirport(code) for code in out_origins]
+    outDestinationAirports = [getAirport(code) for code in out_destinations]
+    inOriginAirports = [getAirport(code) for code in in_origins]
+    inDestinationAirports = [getAirport(code) for code in in_destinations]
 
     start = datetime.strptime(dateFrom, "%Y-%m-%d").date()
     end = datetime.strptime(dateTo, "%Y-%m-%d").date()
@@ -122,75 +125,77 @@ def SearchFlightsRange(
         
         return []
 
-    for origin in originAirports:
-        for destination in destinationAirports:
-            for originReturn in returnAirports:
-                for tripDays in range(minDays, maxDays + 1):
-                    for chunkStart, chunkEnd in dateChunks(start, end):
-                        routeDescription = f"{origin.name} -> {destination.name} -> {originReturn.name} ({tripDays} days, {chunkStart} to {chunkEnd})"
+    for outOrigin in outOriginAirports:
+        for outDestination in outDestinationAirports:
+            for inOrigin in inOriginAirports:
+                for inDestination in inDestinationAirports:
+                    for tripDays in range(minDays, maxDays + 1):
+                        for chunkStart, chunkEnd in dateChunks(start, end):
+                            routeDescription = f"{outOrigin.name} -> {outDestination.name} & {inOrigin.name} -> {inDestination.name} ({tripDays} days, {chunkStart} to {chunkEnd})"
 
-                        print(f"Fetching {routeDescription}")
+                            print(f"Fetching {routeDescription}")
 
-                        filters = DateSearchFilters(
-                            passenger_info=PassengerInfo(adults=adults),
-                            flight_segments=[
-                                FlightSegment(
-                                    departure_airport=[[origin, 0]],
-                                    arrival_airport=[[destination, 0]],
-                                    travel_date=chunkStart.strftime("%Y-%m-%d"),
-                                )
-                            ],
-                            from_date=chunkStart.strftime("%Y-%m-%d"),
-                            to_date=chunkEnd.strftime("%Y-%m-%d"),
-                        )
-
-                        if roundtrip:
-                            returnDate = chunkStart + timedelta(days=tripDays)
-
-                            filters.flight_segments.append(
-                                FlightSegment(
-                                    departure_airport=[[destination, 0]],
-                                    arrival_airport=[[originReturn, 0]],
-                                    travel_date=returnDate.strftime("%Y-%m-%d"),
-                                )
+                            filters = DateSearchFilters(
+                                passenger_info=PassengerInfo(adults=adults),
+                                flight_segments=[
+                                    FlightSegment(
+                                        departure_airport=[[outOrigin, 0]],
+                                        arrival_airport=[[outDestination, 0]],
+                                        travel_date=chunkStart.strftime("%Y-%m-%d"),
+                                    )
+                                ],
+                                from_date=chunkStart.strftime("%Y-%m-%d"),
+                                to_date=chunkEnd.strftime("%Y-%m-%d"),
                             )
 
-                            filters.trip_type = TripType.ROUND_TRIP
-                            filters.duration = tripDays
+                            if roundtrip:
+                                returnDate = chunkStart + timedelta(days=tripDays)
 
-                        if directOnly:
-                            filters.stops = MaxStops.NON_STOP
+                                filters.flight_segments.append(
+                                    FlightSegment(
+                                        departure_airport=[[outOrigin, 0]],
+                                        arrival_airport=[[outDestination, 0]],
+                                        travel_date=returnDate.strftime("%Y-%m-%d"),
+                                    )
+                                )
 
-                        try:
-                            time.sleep(random.uniform(3.0, 5.5))
-                            results = searchWithRetry(filters, routeDescription)
+                                filters.trip_type = TripType.ROUND_TRIP
+                                filters.duration = tripDays
 
-                            print(f"Returned {len(results)} results for {origin.name} -> {destination.name} -> {originReturn.name}")
+                            if directOnly:
+                                filters.stops = MaxStops.NON_STOP
 
-                            for result in results:
-                                dateValues = getattr(result, "date", None)
+                            try:
+                                time.sleep(random.uniform(3.0, 5.5))
+                                results = searchWithRetry(filters, routeDescription)
 
-                                if isinstance(dateValues, (list, tuple)):
-                                    outbound = str(dateValues[0]) if len(dateValues) > 0 else None
-                                    ret = str(dateValues[1]) if len(dateValues) > 1 else None
-                                else:
-                                    outbound = str(dateValues) if dateValues else None
-                                    ret = str(getattr(result, "return_date", None))
+                                print(f"Returned {len(results)} results for {outOrigin.name} -> {outDestination.name} & {inOrigin.name} -> {inDestination.name}")
 
-                                allResults.append({
-                                    "origin": origin.name,
-                                    "destination": destination.name,
-                                    "originReturn": originReturn.name,
-                                    "outboundDate": outbound,
-                                    "returnDate": ret,
-                                    "tripDays": tripDays,
-                                    "price": result.price,
-                                    "currency": getattr(result, "currency", "EUR"),
-                                    "url": GoogleFlightsUrl(origin.name, destination.name, originReturn.name, outbound, ret, getattr(result, "currency", "EUR")),
-                                })
-                        except Exception as e:
-                            print(f"Permanent failure for {routeDescription}: {e}")
-                            continue
+                                for result in results:
+                                    dateValues = getattr(result, "date", None)
+
+                                    if isinstance(dateValues, (list, tuple)):
+                                        outbound = str(dateValues[0]) if len(dateValues) > 0 else None
+                                        ret = str(dateValues[1]) if len(dateValues) > 1 else None
+                                    else:
+                                        outbound = str(dateValues) if dateValues else None
+                                        ret = str(getattr(result, "return_date", None))
+
+                                    allResults.append({
+                                        "outOrigin": outOrigin.name,
+                                        "outDestination": outDestination.name,
+                                        "inOrigin": inOrigin.name,
+                                        "inDestination": inDestination.name,
+                                        "outboundDate": outbound,
+                                        "returnDate": ret,
+                                        "tripDays": tripDays,
+                                        "price": result.price,
+                                        "currency": getattr(result, "currency", "EUR"),
+                                        "url": GoogleFlightsUrl(outOrigin=outOrigin.name, outDestination=outDestination.name, inOrigin=inOrigin.name, inDestination=inDestination.name, outboundDate=outbound, returnDate=ret, currency=getattr(result, "currency", "EUR")),
+                                    })
+                            except Exception as e:
+                                print(f"Permanent failure for {routeDescription}: {e}")
+                                continue
 
     allResults.sort(key=lambda x: x["price"] if x["price"] is not None else 999999)
     return allResults
