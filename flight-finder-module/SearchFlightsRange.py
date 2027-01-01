@@ -100,29 +100,45 @@ def SearchFlightsRange(
         for attempt in range(maxRetries + 1):
             try:
                 search = SearchDates()
+
                 return search.search(
                     filters,
                     currency="EUR",
                     language="en",
                     country="NL",
                 ) or []
+
             except Exception as e:
+                errorText = str(e).lower()
+
                 if not isRetryableError(e):
                     raise
 
                 if attempt >= maxRetries:
-                    print(f"Failed after {maxRetries} retries: {routeDescription}")
+                    print(
+                        f"Failed after {maxRetries} retries: "
+                        f"{routeDescription}"
+                    )
                     raise
 
-                baseDelay = min(300, 30 * (2 ** attempt))
-                jitter = random.uniform(0, 10)
-                delay = baseDelay + jitter
+                isRateLimited = "429" in errorText or "too many requests" in errorText
 
-                print(f"Temporary error while searching {routeDescription}: {e}")
-                print(f"Retrying in {delay:.1f} seconds (attempt {attempt + 1}/{maxRetries})...")
+                if isRateLimited:
+                    # Much longer cooldown for rate limits.
+                    baseDelay = min(1800, 300 * (2 ** attempt))
+                else:
+                    baseDelay = min(300, 30 * (2 ** attempt))
+
+                delay = baseDelay + random.uniform(10, 60)
+
+                print(f"Temporary error: {e}")
+                print(
+                    f"Waiting {delay:.1f} seconds before retry "
+                    f"({attempt + 1}/{maxRetries})..."
+                )
 
                 time.sleep(delay)
-        
+
         return []
 
     for outOrigin in outOriginAirports:
@@ -153,8 +169,8 @@ def SearchFlightsRange(
 
                                 filters.flight_segments.append(
                                     FlightSegment(
-                                        departure_airport=[[outOrigin, 0]],
-                                        arrival_airport=[[outDestination, 0]],
+                                        departure_airport=[[inOrigin, 0]],
+                                        arrival_airport=[[inDestination, 0]],
                                         travel_date=returnDate.strftime("%Y-%m-%d"),
                                     )
                                 )
