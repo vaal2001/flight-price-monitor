@@ -97,9 +97,11 @@ def SearchFlightsRange(
         return any(message in errorText for message in retryableMessages)
 
     def searchWithRetry(filters, routeDescription):
+        print(f"Search: {filters}")
         for attempt in range(maxRetries + 1):
             try:
                 search = SearchDates()
+                print(f"Search: {filters}")
 
                 return search.search(
                     filters,
