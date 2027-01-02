@@ -1,4 +1,17 @@
 {
   "searchDate": "2027-01-02",
   "results": []
+}  {
+      "outOrigin": "ATH",
+      "outDestination": "AMS",
+      "inOrigin": "RTM",
+      "inDestination": "ATH",
+      "outboundDate": "2027-03-05 00:00:00",
+      "returnDate": "2027-03-12 00:00:00",
+      "tripDays": 7,
+      "price": 183.0,
+      "currency": "EUR",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTA1agcIARIDQVRIcgcIARIDQU1TGh4SCjIwMjctMDMtMTJqBwgBEgNSVE1yBwgBEgNBVEhAAUgBcAGCAQsI____________AZgBAw&hl=en&curr=EUR"
+    }
+  ]
 }
